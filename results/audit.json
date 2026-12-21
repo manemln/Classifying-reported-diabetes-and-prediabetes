@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "rows": 253680,
+  "positive": 39977,
+  "unique_reduced_profiles": 124493,
+  "missing_cells": 0,
+  "sha256": "ecbd65727a3b9b730bfd3ba547a181767522f1188fb16077e885945c1030f046"
+}
