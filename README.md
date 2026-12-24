@@ -1,4 +1,4 @@
-# CS251 · Predicting reported diabetes status from health and lifestyle indicators
+# Predicting reported diabetes status from health and lifestyle indicators
 
 Mane Mirzoyan · Individual project
 
