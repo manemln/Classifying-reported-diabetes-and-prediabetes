@@ -1,6 +1,6 @@
 # Predicting reported diabetes status from health and lifestyle indicators
 
-Mane Mirzoyan · Individual project
+Mane Mirzoyan 
 
 ## Overview
 This repository contains two self-contained notebooks built on the 2015 BRFSS Diabetes Health Indicators dataset:
